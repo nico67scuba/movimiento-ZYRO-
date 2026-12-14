@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FORMA: laboratorio interactivo de movimiento generativo.">
+  <title>FORMA — Laboratorio de movimiento interactivo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="wordmark" href="#inicio" aria-label="FORMA inicio">FORMA<span>.</span></a>
+      <div class="topbar-meta"><span class="status-dot"></span> LABORATORIO DE MOVIMIENTO</div>
+      <a class="top-link" href="#experimento">EXPLORAR <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="inicio">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="eyebrow"><span>ESTUDIO GENERATIVO</span><span>—</span><span>EXPERIMENTO 001 / 2026</span></div>
+        <h1 id="hero-title">El movimiento<br>es una <span>forma</span><br>de expresión<span class="period">.</span></h1>
+        <div class="hero-bottom">
+          <p>Una exploración interactiva sobre cómo puntos, líneas y movimiento pueden construir un lenguaje visual.</p>
+          <a class="scroll-cue" href="#experimento">DESPLAZA PARA EXPLORAR <span>↓</span></a>
+        </div>
+      </section>
+
+      <section class="experiment" id="experimento" aria-labelledby="experiment-title">
+        <div class="section-heading">
+          <div><span class="section-index">01 / LIENZO</span><h2 id="experiment-title">Campo de partículas<span>.</span></h2></div>
+          <div class="live-label"><span class="status-dot"></span><span id="statusText">SISTEMA ACTIVO</span></div>
+        </div>
+        <div class="canvas-frame" id="canvasFrame">
+          <canvas id="particleCanvas" aria-label="Campo de partículas interactivo. Mueve el cursor para alterar su movimiento."></canvas>
+          <div class="canvas-corner corner-tl">MUEVE EL CURSOR</div>
+          <div class="canvas-corner corner-tr">80 PARTÍCULAS</div>
+          <div class="canvas-corner corner-bl">SISTEMA GENERATIVO</div>
+          <div class="canvas-corner corner-br">001—∞</div>
+          <div class="canvas-hint" id="canvasHint">MUEVE EL CURSOR PARA INTERACTUAR</div>
+        </div>
+        <div class="canvas-caption"><span>FIG. 01 — CONEXIONES ORGÁNICAS</span><span>EN TIEMPO REAL / LIENZO INTERACTIVO</span></div>
+      </section>
+
+      <section class="controls-section" aria-labelledby="controls-title">
+        <div class="section-heading controls-heading">
+          <div><span class="section-index">02 / CONTROLES</span><h2 id="controls-title">Cambia el comportamiento<span>.</span></h2></div>
+          <p>Modifica los parámetros y observa cómo cambia el sistema visual.</p>
+        </div>
+        <div class="control-panel">
+          <div class="control-item">
+            <div class="control-label"><label for="speedRange">VELOCIDAD</label><output id="speedValue" for="speedRange">1.0×</output></div>
+            <input id="speedRange" type="range" min="0.2" max="2.5" step="0.1" value="1">
+            <div class="range-ends"><span>LENTO</span><span>RÁPIDO</span></div>
+          </div>
+          <div class="control-item">
+            <div class="control-label"><label for="intensityRange">INTENSIDAD</label><output id="intensityValue" for="intensityRange">120</output></div>
+            <input id="intensityRange" type="range" min="40" max="220" step="10" value="120">
+            <div class="range-ends"><span>SUAVE</span><span>FUERTE</span></div>
+          </div>
+          <div class="control-action">
+            <span class="action-label">ANIMACIÓN CONTINUA</span>
+            <button id="pauseButton" class="pause-button" type="button"><span class="pause-icon">Ⅱ</span><span id="pauseText">PAUSAR MOVIMIENTO</span></button>
+          </div>
+        </div>
+        <p class="control-note"><span class="note-mark">i</span> La velocidad modifica el desplazamiento de las partículas. La intensidad modifica su interacción y el ritmo visual de los elementos CSS.</p>
+      </section>
+
+      <section class="principles" aria-labelledby="principles-title">
+        <div class="section-heading">
+          <div><span class="section-index">03 / IDEA</span><h2 id="principles-title">Elementos simples.<br>Posibilidades infinitas<span>.</span></h2></div>
+        </div>
+        <div class="principle-grid">
+          <article class="principle-card"><span class="card-number">01</span><div class="mini-shape shape-point"></div><h3>PUNTO</h3><p>Una unidad mínima que construye una composición.</p></article>
+          <article class="principle-card"><span class="card-number">02</span><div class="mini-shape shape-line"></div><h3>CONEXIÓN</h3><p>La distancia crea relaciones entre los elementos.</p></article>
+          <article class="principle-card"><span class="card-number">03</span><div class="mini-shape shape-orbit"></div><h3>MOVIMIENTO</h3><p>La interacción transforma una forma estática en experiencia.</p></article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer"><a class="wordmark footer-wordmark" href="#inicio">FORMA<span>.</span></a><div class="footer-credit"><span class="footer-name">NICOLÁS HERRERA <span class="alias">(ZYRO)</span></span><span>DISEÑO MULTIMEDIA</span><span>UNIVERSIDAD POLITÉCNICA SALESIANA</span></div></footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
